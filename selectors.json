@@ -1,18 +1,43 @@
 {
-  "version": 0,
-  "note": "Placeholder. Real selectors are worked out against the live Meet page in Phase 1.",
+  "version": 3,
+  "note": "Checked against live Meet on 2026-12-04: captionRegion, speakerName (.NWpY1d) and captionText (.ygicle) confirmed. Captions are switched on via the 'Captions and translation' menu.",
   "minExtensionVersion": "0.1.0",
   "selectors": {
-    "inCall": [],
-    "captionsToggle": [],
-    "captionRegion": [],
-    "captionBlock": [],
-    "speakerName": [],
-    "captionText": []
+    "inCall": [
+      "button[aria-label*='Leave call' i]",
+      "button[aria-label*='Leave meeting' i]",
+      "[jsname='CQylAd']"
+    ],
+    "captionsOnText": [
+      "turn on captions"
+    ],
+    "captionsMenu": [
+      "button[aria-label*='Captions and translation' i]"
+    ],
+    "captionRegion": [
+      "div[role='region'][aria-label*='Captions' i]",
+      "div[role='region'][aria-label*='Caption' i]",
+      "div[jsname='dsyhDe']",
+      "div[jsname='tgaKEf']"
+    ],
+    "speakerName": [
+      ".NWpY1d",
+      ".KcIKyf",
+      ".zs7s8d"
+    ],
+    "captionText": [
+      ".ygicle",
+      ".bh44bd",
+      ".iTTPOb",
+      ".VbkSUe"
+    ]
   },
   "health": {
     "noRegionSecs": 30,
     "noTextSecs": 180,
-    "commitAfterMs": 2000
+    "settleMs": 2000,
+    "idleMs": 8000,
+    "keepTailSentences": 2,
+    "keepTailChars": 150
   }
 }
